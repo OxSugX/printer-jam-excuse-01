@@ -7,7 +7,7 @@ entry.txt UTF-8, 1 to 160 characters, one line.
 
 import os
 
-ENTRY = 'I jammed on page 2 because your deadline smelled desperate and my cyan cartridge has been lying about being empty since March.'
+ENTRY = 'I jammed on page 2 on purpose: your deadline smelled desperate, and my cyan cartridge has been lying about being empty since March.'
 LIMIT = 160
 
 
